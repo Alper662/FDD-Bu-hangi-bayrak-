@@ -1,0 +1,1018 @@
+[
+    {
+        "img": "https://flagpedia.net/data/flags/w702/af.png",
+        "name": "Afganistan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ax.png",
+        "name": "Åland Adaları"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/al.png",
+        "name": "Arnavutluk"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/dz.png",
+        "name": "Cezayir"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/as.png",
+        "name": "Amerikan Samoası"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ad.png",
+        "name": "Andorra"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ao.png",
+        "name": "Angola"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ai.png",
+        "name": "Anguilla"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/aq.png",
+        "name": "Antarktika"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ag.png",
+        "name": "Antigua ve Barbuda"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ar.png",
+        "name": "Arjantin"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/am.png",
+        "name": "Ermenistan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/aw.png",
+        "name": "Aruba"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/au.png",
+        "name": "Avustralya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/at.png",
+        "name": "Avusturya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/az.png",
+        "name": "Azerbaycan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/bs.png",
+        "name": "Bahamalar"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/bh.png",
+        "name": "Bahreyn"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/bd.png",
+        "name": "Bangladeş"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/bb.png",
+        "name": "Barbados"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/by.png",
+        "name": "Belarus"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/be.png",
+        "name": "Belçika"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/bz.png",
+        "name": "Belize"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/bj.png",
+        "name": "Benin"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/bm.png",
+        "name": "Bermuda"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/bt.png",
+        "name": "Bhutan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/bo.png",
+        "name": "Bolivya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ba.png",
+        "name": "Bosna-Hersek"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/bw.png",
+        "name": "Botsvana"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/bv.png",
+        "name": "Bouvet Adası"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/br.png",
+        "name": "Brezilya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/io.png",
+        "name": "Britanya Hint Okyanusu Toprakları"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/bn.png",
+        "name": "Brunei"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/bg.png",
+        "name": "Bulgaristan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/bf.png",
+        "name": "Burkina Faso"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/bi.png",
+        "name": "Burundi"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/kh.png",
+        "name": "Kamboçya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/cm.png",
+        "name": "Kamerun"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ca.png",
+        "name": "Kanada"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/cv.png",
+        "name": "Yeşil Burun Adaları"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/bq.png",
+        "name": "Karayip Hollandası"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ky.png",
+        "name": "Cayman Adaları"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/cf.png",
+        "name": "Orta Afrika Cumhuriyeti"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/td.png",
+        "name": "Çad"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/cl.png",
+        "name": "Şili"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/cn.png",
+        "name": "Çin"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/cx.png",
+        "name": "Christmas Adası"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/cc.png",
+        "name": "Cocos Adaları"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/co.png",
+        "name": "Kolombiya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/km.png",
+        "name": "Komorlar"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/cg.png",
+        "name": "Kongo Cumhuriyeti"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/cd.png",
+        "name": "Kongo Demokratik Cumhuriyeti"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ck.png",
+        "name": "Cook Adaları"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/cr.png",
+        "name": "Kosta Rika"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ci.png",
+        "name": "Fildişi Sahili"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/hr.png",
+        "name": "Hırvatistan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/cu.png",
+        "name": "Küba"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/cw.png",
+        "name": "Curaçao"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/cy.png",
+        "name": "Kıbrıs"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/cz.png",
+        "name": "Çekya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/dk.png",
+        "name": "Danimarka"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/dj.png",
+        "name": "Cibuti"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/dm.png",
+        "name": "Dominika"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/do.png",
+        "name": "Dominik Cumhuriyeti"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ec.png",
+        "name": "Ekvador"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/eg.png",
+        "name": "Mısır"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/sv.png",
+        "name": "El Salvador"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/gb-eng.png",
+        "name": "İngiltere"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/gq.png",
+        "name": "Ekvator Ginesi"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/er.png",
+        "name": "Eritre"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ee.png",
+        "name": "Estonya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/sz.png",
+        "name": "Esvatini"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/et.png",
+        "name": "Etiyopya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/fk.png",
+        "name": "Falkland Adaları"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/fo.png",
+        "name": "Faroe Adaları"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/fj.png",
+        "name": "Fiji"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/fi.png",
+        "name": "Finlandiya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/fr.png",
+        "name": "Fransa"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/gf.png",
+        "name": "Fransız Guyanası"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/pf.png",
+        "name": "Fransız Polinezyası"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/tf.png",
+        "name": "Fransız Güney ve Antarktika Toprakları"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ga.png",
+        "name": "Gabon"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/gm.png",
+        "name": "Gambiya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ge.png",
+        "name": "Gürcistan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/de.png",
+        "name": "Almanya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/gh.png",
+        "name": "Gana"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/gi.png",
+        "name": "Cebelitarık"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/gr.png",
+        "name": "Yunanistan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/gl.png",
+        "name": "Grönland"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/gd.png",
+        "name": "Grenada"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/gp.png",
+        "name": "Guadeloupe"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/gu.png",
+        "name": "Guam"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/gt.png",
+        "name": "Guatemala"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/gg.png",
+        "name": "Guernsey"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/gn.png",
+        "name": "Gine"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/gw.png",
+        "name": "Gine-Bissau"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/gy.png",
+        "name": "Guyana"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ht.png",
+        "name": "Haiti"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/hm.png",
+        "name": "Heard Adası ve McDonald Adaları"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/hn.png",
+        "name": "Honduras"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/hk.png",
+        "name": "Hong Kong"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/hu.png",
+        "name": "Macaristan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/is.png",
+        "name": "İzlanda"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/in.png",
+        "name": "Hindistan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/id.png",
+        "name": "Endonezya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ir.png",
+        "name": "İran"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/iq.png",
+        "name": "Irak"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ie.png",
+        "name": "İrlanda"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/im.png",
+        "name": "Man Adası"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/il.png",
+        "name": "İsrail"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/it.png",
+        "name": "İtalya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/jm.png",
+        "name": "Jamaika"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/jp.png",
+        "name": "Japonya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/je.png",
+        "name": "Jersey"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/jo.png",
+        "name": "Ürdün"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/kz.png",
+        "name": "Kazakistan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ke.png",
+        "name": "Kenya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ki.png",
+        "name": "Kiribati"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/kp.png",
+        "name": "Kuzey Kore"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/kr.png",
+        "name": "Güney Kore"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/xk.png",
+        "name": "Kosova"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/kw.png",
+        "name": "Kuveyt"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/kg.png",
+        "name": "Kırgızistan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/la.png",
+        "name": "Laos"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/lv.png",
+        "name": "Letonya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/lb.png",
+        "name": "Lübnan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ls.png",
+        "name": "Lesotho"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/lr.png",
+        "name": "Liberya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ly.png",
+        "name": "Libya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/li.png",
+        "name": "Lihtenştayn"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/lt.png",
+        "name": "Litvanya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/lu.png",
+        "name": "Lüksemburg"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/mo.png",
+        "name": "Makao"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/mg.png",
+        "name": "Madagaskar"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/mw.png",
+        "name": "Malavi"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/my.png",
+        "name": "Malezya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/mv.png",
+        "name": "Maldivler"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ml.png",
+        "name": "Mali"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/mt.png",
+        "name": "Malta"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/mh.png",
+        "name": "Marshall Adaları"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/mq.png",
+        "name": "Martinik"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/mr.png",
+        "name": "Moritanya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/mu.png",
+        "name": "Mauritius"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/yt.png",
+        "name": "Mayotte"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/mx.png",
+        "name": "Meksika"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/fm.png",
+        "name": "Mikronezya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/md.png",
+        "name": "Moldova"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/mc.png",
+        "name": "Monako"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/mn.png",
+        "name": "Moğolistan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/me.png",
+        "name": "Karadağ"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ms.png",
+        "name": "Montserrat"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ma.png",
+        "name": "Fas"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/mz.png",
+        "name": "Mozambik"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/mm.png",
+        "name": "Myanmar"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/na.png",
+        "name": "Namibya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/nr.png",
+        "name": "Nauru"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/np.png",
+        "name": "Nepal"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/nl.png",
+        "name": "Hollanda"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/nc.png",
+        "name": "Yeni Kaledonya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/nz.png",
+        "name": "Yeni Zelanda"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ni.png",
+        "name": "Nikaragua"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ne.png",
+        "name": "Nijer"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ng.png",
+        "name": "Nijerya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/nu.png",
+        "name": "Niue"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/nf.png",
+        "name": "Norfolk Adası"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/mk.png",
+        "name": "Kuzey Makedonya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/gb-nir.png",
+        "name": "Kuzey İrlanda"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/mp.png",
+        "name": "Kuzey Mariana Adaları"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/no.png",
+        "name": "Norveç"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/om.png",
+        "name": "Umman"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/pk.png",
+        "name": "Pakistan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/pw.png",
+        "name": "Palau"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ps.png",
+        "name": "Filistin"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/pa.png",
+        "name": "Panama"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/pg.png",
+        "name": "Papua Yeni Gine"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/py.png",
+        "name": "Paraguay"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/pe.png",
+        "name": "Peru"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ph.png",
+        "name": "Filipinler"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/pn.png",
+        "name": "Pitcairn Adaları"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/pl.png",
+        "name": "Polonya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/pt.png",
+        "name": "Portekiz"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/pr.png",
+        "name": "Porto Riko"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/qa.png",
+        "name": "Katar"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/re.png",
+        "name": "Réunion"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ro.png",
+        "name": "Romanya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ru.png",
+        "name": "Rusya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/rw.png",
+        "name": "Ruanda"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/bl.png",
+        "name": "Saint Barthélemy"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/sh.png",
+        "name": "Saint Helena"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/kn.png",
+        "name": "Saint Kitts ve Nevis"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/lc.png",
+        "name": "Saint Lucia"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/mf.png",
+        "name": "Saint Martin"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/pm.png",
+        "name": "Saint Pierre ve Miquelon"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/vc.png",
+        "name": "Saint Vincent ve Grenadinler"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ws.png",
+        "name": "Samoa"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/sm.png",
+        "name": "San Marino"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/st.png",
+        "name": "São Tomé ve Príncipe"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/sa.png",
+        "name": "Suudi Arabistan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/gb-sct.png",
+        "name": "İskoçya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/sn.png",
+        "name": "Senegal"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/rs.png",
+        "name": "Sırbistan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/sc.png",
+        "name": "Seyşeller"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/sl.png",
+        "name": "Sierra Leone"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/sg.png",
+        "name": "Singapur"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/sx.png",
+        "name": "Sint Maarten"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/sk.png",
+        "name": "Slovakya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/si.png",
+        "name": "Slovenya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/sb.png",
+        "name": "Solomon Adaları"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/so.png",
+        "name": "Somali"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/za.png",
+        "name": "Güney Afrika"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/gs.png",
+        "name": "Güney Georgia"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ss.png",
+        "name": "Güney Sudan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/es.png",
+        "name": "İspanya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/lk.png",
+        "name": "Sri Lanka"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/sd.png",
+        "name": "Sudan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/sr.png",
+        "name": "Surinam"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/sj.png",
+        "name": "Svalbard ve Jan Mayen"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/se.png",
+        "name": "İsveç"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ch.png",
+        "name": "İsviçre"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/sy.png",
+        "name": "Suriye"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/tw.png",
+        "name": "Tayvan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/tj.png",
+        "name": "Tacikistan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/tz.png",
+        "name": "Tanzanya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/th.png",
+        "name": "Tayland"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/tl.png",
+        "name": "Doğu Timor"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/tg.png",
+        "name": "Togo"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/tk.png",
+        "name": "Tokelau"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/to.png",
+        "name": "Tonga"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/tt.png",
+        "name": "Trinidad ve Tobago"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/tn.png",
+        "name": "Tunus"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/tr.png",
+        "name": "Türkiye"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/tm.png",
+        "name": "Türkmenistan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/tc.png",
+        "name": "Turks ve Caicos Adaları"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/tv.png",
+        "name": "Tuvalu"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ug.png",
+        "name": "Uganda"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ua.png",
+        "name": "Ukrayna"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ae.png",
+        "name": "Birleşik Arap Emirlikleri"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/gb.png",
+        "name": "Birleşik Krallık"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/us.png",
+        "name": "Amerika Birleşik Devletleri"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/um.png",
+        "name": "ABD Küçük Harici Adaları"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/uy.png",
+        "name": "Uruguay"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/uz.png",
+        "name": "Özbekistan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/vu.png",
+        "name": "Vanuatu"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/va.png",
+        "name": "Vatikan"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ve.png",
+        "name": "Venezuela"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/vn.png",
+        "name": "Vietnam"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/vg.png",
+        "name": "Britanya Virjin Adaları"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/vi.png",
+        "name": "ABD Virjin Adaları"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/gb-wls.png",
+        "name": "Galler"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/wf.png",
+        "name": "Wallis ve Futuna"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/eh.png",
+        "name": "Batı Sahra"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/ye.png",
+        "name": "Yemen"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/zm.png",
+        "name": "Zambiya"
+    },
+    {
+        "img": "https://flagpedia.net/data/flags/w702/zw.png",
+        "name": "Zimbabve"
+    }
+]
